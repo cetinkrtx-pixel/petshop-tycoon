@@ -1,0 +1,42 @@
+{
+  "button": {
+    "size": [
+      512,
+      208
+    ],
+    "nine_patch_margin": 72,
+    "variants": [
+      "primary",
+      "secondary",
+      "info",
+      "premium",
+      "danger",
+      "neutral"
+    ],
+    "text_color": {
+      "primary": "#3D1A00",
+      "secondary": "#3D1A00",
+      "info": "#FFF6E9",
+      "premium": "#FFF6E9",
+      "danger": "#FFF6E9",
+      "neutral": "#2A1F3D"
+    }
+  },
+  "panel": {
+    "size": [
+      512,
+      512
+    ],
+    "nine_patch_margin": 96,
+    "variants": [
+      "glass",
+      "card",
+      "dark"
+    ]
+  },
+  "app_icon": {
+    "full_bleed": 512,
+    "adaptive": 432,
+    "safe_fraction": 0.66
+  }
+}

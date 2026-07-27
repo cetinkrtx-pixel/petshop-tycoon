@@ -1,0 +1,1121 @@
+{
+  "pets": [
+    {
+      "id": "cat_tabby",
+      "name": "Tekir",
+      "kind": "pet",
+      "rarity": "common",
+      "palette": {
+        "coat": "#F0A15C",
+        "eye": "#3FBF8A",
+        "rarity": "#9FB0C3"
+      },
+      "midjourney": "cute cat character, warm ginger orange coat, emerald green eyes, pointed upright ears, long tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute cat character, warm ginger orange coat, emerald green eyes, pointed upright ears, long tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute cat character, warm ginger orange coat, emerald green eyes, pointed upright ears, long tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "cat, stylized cartoon, warm ginger orange fur, pointed upright ears, long tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "cat_snow",
+      "name": "Van Kedisi",
+      "kind": "pet",
+      "rarity": "rare",
+      "palette": {
+        "coat": "#FBF4EA",
+        "eye": "#4A8FE0",
+        "rarity": "#4FA8F5"
+      },
+      "midjourney": "cute cat character, snow white coat, sapphire blue eyes, pointed upright ears, thick fluffy tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute cat character, snow white coat, sapphire blue eyes, pointed upright ears, thick fluffy tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute cat character, snow white coat, sapphire blue eyes, pointed upright ears, thick fluffy tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "cat, stylized cartoon, snow white fur, pointed upright ears, thick fluffy tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "cat_char",
+      "name": "British",
+      "kind": "pet",
+      "rarity": "rare",
+      "palette": {
+        "coat": "#4A4458",
+        "eye": "#F2A03D",
+        "rarity": "#4FA8F5"
+      },
+      "midjourney": "cute cat character, soft charcoal grey coat, amber eyes, oversized round head, flat short muzzle, small round ears, short tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute cat character, soft charcoal grey coat, amber eyes, oversized round head, flat short muzzle, small round ears, short tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute cat character, soft charcoal grey coat, amber eyes, oversized round head, flat short muzzle, small round ears, short tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "cat, stylized cartoon, soft charcoal grey fur, oversized round head, flat short muzzle, small round ears, short tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "cat_lilac",
+      "name": "Ragdoll",
+      "kind": "pet",
+      "rarity": "epic",
+      "palette": {
+        "coat": "#C2AEE6",
+        "eye": "#4A8FE0",
+        "rarity": "#A26BFA"
+      },
+      "midjourney": "cute cat character, gentle lilac purple coat, sapphire blue eyes, chunky body, pointed upright ears, thick fluffy tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute cat character, gentle lilac purple coat, sapphire blue eyes, chunky body, pointed upright ears, thick fluffy tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute cat character, gentle lilac purple coat, sapphire blue eyes, chunky body, pointed upright ears, thick fluffy tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "cat, stylized cartoon, gentle lilac purple fur, chunky body, pointed upright ears, thick fluffy tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "dog_golden",
+      "name": "Golden",
+      "kind": "pet",
+      "rarity": "common",
+      "palette": {
+        "coat": "#FFD979",
+        "eye": "#A87848",
+        "rarity": "#9FB0C3"
+      },
+      "midjourney": "cute dog character, sunny yellow coat, hazel eyes, long legs, long muzzle, long floppy ears, thick fluffy tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute dog character, sunny yellow coat, hazel eyes, long legs, long muzzle, long floppy ears, thick fluffy tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute dog character, sunny yellow coat, hazel eyes, long legs, long muzzle, long floppy ears, thick fluffy tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "dog, stylized cartoon, sunny yellow fur, long legs, long muzzle, long floppy ears, thick fluffy tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "dog_choco",
+      "name": "Labrador",
+      "kind": "pet",
+      "rarity": "common",
+      "palette": {
+        "coat": "#8A5A3C",
+        "eye": "#A87848",
+        "rarity": "#9FB0C3"
+      },
+      "midjourney": "cute dog character, rich chocolate brown coat, hazel eyes, long legs, long muzzle, long floppy ears, long tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute dog character, rich chocolate brown coat, hazel eyes, long legs, long muzzle, long floppy ears, long tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute dog character, rich chocolate brown coat, hazel eyes, long legs, long muzzle, long floppy ears, long tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "dog, stylized cartoon, rich chocolate brown fur, long legs, long muzzle, long floppy ears, long tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "dog_slate",
+      "name": "Husky",
+      "kind": "pet",
+      "rarity": "rare",
+      "palette": {
+        "coat": "#8D9BB0",
+        "eye": "#4A8FE0",
+        "rarity": "#4FA8F5"
+      },
+      "midjourney": "cute dog character, cool slate grey coat, sapphire blue eyes, pointed upright ears, thick fluffy tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute dog character, cool slate grey coat, sapphire blue eyes, pointed upright ears, thick fluffy tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute dog character, cool slate grey coat, sapphire blue eyes, pointed upright ears, thick fluffy tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "dog, stylized cartoon, cool slate grey fur, pointed upright ears, thick fluffy tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "dog_caramel",
+      "name": "Pomeranian",
+      "kind": "pet",
+      "rarity": "epic",
+      "palette": {
+        "coat": "#C98A4B",
+        "eye": "#3A3348",
+        "rarity": "#A26BFA"
+      },
+      "midjourney": "cute dog character, golden caramel coat, glossy black eyes, oversized round head, short stubby legs, flat short muzzle, slender body, pointed upright ears, thick fluffy tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute dog character, golden caramel coat, glossy black eyes, oversized round head, short stubby legs, flat short muzzle, slender body, pointed upright ears, thick fluffy tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute dog character, golden caramel coat, glossy black eyes, oversized round head, short stubby legs, flat short muzzle, slender body, pointed upright ears, thick fluffy tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "dog, stylized cartoon, golden caramel fur, oversized round head, short stubby legs, flat short muzzle, slender body, pointed upright ears, thick fluffy tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "rab_cream",
+      "name": "Hollanda",
+      "kind": "pet",
+      "rarity": "common",
+      "palette": {
+        "coat": "#F6E3C8",
+        "eye": "#3A3348",
+        "rarity": "#9FB0C3"
+      },
+      "midjourney": "cute rabbit character, creamy off-white coat, glossy black eyes, short stubby legs, flat short muzzle, tall upright ears, round puff tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute rabbit character, creamy off-white coat, glossy black eyes, short stubby legs, flat short muzzle, tall upright ears, round puff tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute rabbit character, creamy off-white coat, glossy black eyes, short stubby legs, flat short muzzle, tall upright ears, round puff tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "rabbit, stylized cartoon, creamy off-white fur, short stubby legs, flat short muzzle, tall upright ears, round puff tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "rab_ink",
+      "name": "Rex",
+      "kind": "pet",
+      "rarity": "rare",
+      "palette": {
+        "coat": "#3A3348",
+        "eye": "#3A3348",
+        "rarity": "#4FA8F5"
+      },
+      "midjourney": "cute rabbit character, near-black ink blue coat, glossy black eyes, short stubby legs, flat short muzzle, tall upright ears, round puff tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute rabbit character, near-black ink blue coat, glossy black eyes, short stubby legs, flat short muzzle, tall upright ears, round puff tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute rabbit character, near-black ink blue coat, glossy black eyes, short stubby legs, flat short muzzle, tall upright ears, round puff tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "rabbit, stylized cartoon, near-black ink blue fur, short stubby legs, flat short muzzle, tall upright ears, round puff tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "rab_blush",
+      "name": "Angora",
+      "kind": "pet",
+      "rarity": "epic",
+      "palette": {
+        "coat": "#F3C4C0",
+        "eye": "#F2A03D",
+        "rarity": "#A26BFA"
+      },
+      "midjourney": "cute rabbit character, pale blush pink coat, amber eyes, oversized round head, short stubby legs, flat short muzzle, tall upright ears, round puff tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute rabbit character, pale blush pink coat, amber eyes, oversized round head, short stubby legs, flat short muzzle, tall upright ears, round puff tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute rabbit character, pale blush pink coat, amber eyes, oversized round head, short stubby legs, flat short muzzle, tall upright ears, round puff tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "rabbit, stylized cartoon, pale blush pink fur, oversized round head, short stubby legs, flat short muzzle, tall upright ears, round puff tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "bird_sky",
+      "name": "Muhabbet",
+      "kind": "pet",
+      "rarity": "common",
+      "palette": {
+        "coat": "#9BC4EE",
+        "eye": "#3A3348",
+        "rarity": "#9FB0C3"
+      },
+      "midjourney": "cute bird character, soft sky blue coat, glossy black eyes, short stubby legs, flat short muzzle, slender body, fan-shaped tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute bird character, soft sky blue coat, glossy black eyes, short stubby legs, flat short muzzle, slender body, fan-shaped tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute bird character, soft sky blue coat, glossy black eyes, short stubby legs, flat short muzzle, slender body, fan-shaped tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "bird, stylized cartoon, soft sky blue fur, short stubby legs, flat short muzzle, slender body, fan-shaped tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "bird_sunny",
+      "name": "Kanarya",
+      "kind": "pet",
+      "rarity": "common",
+      "palette": {
+        "coat": "#FFD979",
+        "eye": "#3A3348",
+        "rarity": "#9FB0C3"
+      },
+      "midjourney": "cute bird character, sunny yellow coat, glossy black eyes, short stubby legs, flat short muzzle, slender body, fan-shaped tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute bird character, sunny yellow coat, glossy black eyes, short stubby legs, flat short muzzle, slender body, fan-shaped tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute bird character, sunny yellow coat, glossy black eyes, short stubby legs, flat short muzzle, slender body, fan-shaped tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "bird, stylized cartoon, sunny yellow fur, short stubby legs, flat short muzzle, slender body, fan-shaped tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "bird_jade",
+      "name": "Papağan",
+      "kind": "pet",
+      "rarity": "epic",
+      "palette": {
+        "coat": "#6FBF9A",
+        "eye": "#F2A03D",
+        "rarity": "#A26BFA"
+      },
+      "midjourney": "cute bird character, jade green coat, amber eyes, oversized round head, short stubby legs, flat short muzzle, fan-shaped tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute bird character, jade green coat, amber eyes, oversized round head, short stubby legs, flat short muzzle, fan-shaped tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute bird character, jade green coat, amber eyes, oversized round head, short stubby legs, flat short muzzle, fan-shaped tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "bird, stylized cartoon, jade green fur, oversized round head, short stubby legs, flat short muzzle, fan-shaped tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "fish_coral",
+      "name": "Japon Balığı",
+      "kind": "pet",
+      "rarity": "common",
+      "palette": {
+        "coat": "#FF9E7D",
+        "eye": "#3A3348",
+        "rarity": "#9FB0C3"
+      },
+      "midjourney": "cute fish character, warm coral orange coat, glossy black eyes, short stubby legs, flat short muzzle, fan-shaped tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute fish character, warm coral orange coat, glossy black eyes, short stubby legs, flat short muzzle, fan-shaped tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute fish character, warm coral orange coat, glossy black eyes, short stubby legs, flat short muzzle, fan-shaped tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "fish, stylized cartoon, warm coral orange fur, short stubby legs, flat short muzzle, fan-shaped tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "fish_sky",
+      "name": "Beta",
+      "kind": "pet",
+      "rarity": "rare",
+      "palette": {
+        "coat": "#9BC4EE",
+        "eye": "#3A3348",
+        "rarity": "#4FA8F5"
+      },
+      "midjourney": "cute fish character, soft sky blue coat, glossy black eyes, slightly small head, short stubby legs, flat short muzzle, flowing veil tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute fish character, soft sky blue coat, glossy black eyes, slightly small head, short stubby legs, flat short muzzle, flowing veil tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute fish character, soft sky blue coat, glossy black eyes, slightly small head, short stubby legs, flat short muzzle, flowing veil tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "fish, stylized cartoon, soft sky blue fur, slightly small head, short stubby legs, flat short muzzle, flowing veil tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "fish_ruby",
+      "name": "Diskus",
+      "kind": "pet",
+      "rarity": "epic",
+      "palette": {
+        "coat": "#E0576B",
+        "eye": "#F2A03D",
+        "rarity": "#A26BFA"
+      },
+      "midjourney": "cute fish character, deep ruby red coat, amber eyes, short stubby legs, flat short muzzle, chunky body, fan-shaped tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute fish character, deep ruby red coat, amber eyes, short stubby legs, flat short muzzle, chunky body, fan-shaped tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute fish character, deep ruby red coat, amber eyes, short stubby legs, flat short muzzle, chunky body, fan-shaped tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "fish, stylized cartoon, deep ruby red fur, short stubby legs, flat short muzzle, chunky body, fan-shaped tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "exo_mint",
+      "name": "Kutup Tavşanı",
+      "kind": "pet",
+      "rarity": "legendary",
+      "palette": {
+        "coat": "#A8DCC9",
+        "eye": "#4A8FE0",
+        "rarity": "#FFB020"
+      },
+      "midjourney": "cute rabbit character, pale mint green coat, sapphire blue eyes, oversized round head, short stubby legs, flat short muzzle, tall upright ears, round puff tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute rabbit character, pale mint green coat, sapphire blue eyes, oversized round head, short stubby legs, flat short muzzle, tall upright ears, round puff tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute rabbit character, pale mint green coat, sapphire blue eyes, oversized round head, short stubby legs, flat short muzzle, tall upright ears, round puff tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "rabbit, stylized cartoon, pale mint green fur, oversized round head, short stubby legs, flat short muzzle, tall upright ears, round puff tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "exo_jade",
+      "name": "Orman Kedisi",
+      "kind": "pet",
+      "rarity": "legendary",
+      "palette": {
+        "coat": "#6FBF9A",
+        "eye": "#3FBF8A",
+        "rarity": "#FFB020"
+      },
+      "midjourney": "cute cat character, jade green coat, emerald green eyes, long legs, chunky body, pointed upright ears, thick fluffy tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute cat character, jade green coat, emerald green eyes, long legs, chunky body, pointed upright ears, thick fluffy tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute cat character, jade green coat, emerald green eyes, long legs, chunky body, pointed upright ears, thick fluffy tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "cat, stylized cartoon, jade green fur, long legs, chunky body, pointed upright ears, thick fluffy tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    },
+    {
+      "id": "exo_ruby",
+      "name": "Ateş Kuşu",
+      "kind": "pet",
+      "rarity": "mythic",
+      "palette": {
+        "coat": "#E0576B",
+        "eye": "#F2A03D",
+        "rarity": "#FF5FA2"
+      },
+      "midjourney": "cute bird character, deep ruby red coat, amber eyes, oversized round head, short stubby legs, flat short muzzle, flowing veil tail, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body, three-quarter view --ar 1:1 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "cute bird character, deep ruby red coat, amber eyes, oversized round head, short stubby legs, flat short muzzle, flowing veil tail, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, three-quarter view, plain neutral background, centered, soft studio lighting\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a cute bird character, deep ruby red coat, amber eyes, oversized round head, short stubby legs, flat short muzzle, flowing veil tail. It stands in a relaxed three-quarter view against a plain, softly lit background, framed head to toe with a little space around it.",
+      "model_3d": "bird, stylized cartoon, deep ruby red fur, oversized round head, short stubby legs, flat short muzzle, flowing veil tail, single subject, symmetrical A-pose, neutral expression, plain white background, no props, even diffuse lighting, full body visible, clean silhouette"
+    }
+  ],
+  "characters": [
+    {
+      "id": "player_f",
+      "name": "Oyuncu (Kadın)",
+      "kind": "character",
+      "palette": {
+        "skin": "#E0A97B",
+        "hair": "#4A2E20",
+        "outfit": "#FF8A3D"
+      },
+      "anims": [
+        "idle",
+        "walk",
+        "run",
+        "interact",
+        "happy",
+        "sad",
+        "buy"
+      ],
+      "midjourney": "adult shop owner in a smart casual outfit, slim build, ponytail hair, friendly warm expression, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body character sheet, T-pose --ar 2:3 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "adult shop owner in a smart casual outfit, slim build, ponytail hair, friendly warm expression, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, T-pose, character turnaround, plain neutral background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a adult shop owner in a smart casual outfit, slim build, ponytail hair, friendly warm expression, shown full body in a relaxed T-pose for a character turnaround, against a plain background.",
+      "model_3d": "stylized cartoon adult character, slim build, ponytail hair, single subject, symmetrical T-pose, arms straight out, plain white background, even diffuse lighting, full body, game-ready proportions, clean silhouette"
+    },
+    {
+      "id": "player_m",
+      "name": "Oyuncu (Erkek)",
+      "kind": "character",
+      "palette": {
+        "skin": "#C08552",
+        "hair": "#2E2018",
+        "outfit": "#FF8A3D"
+      },
+      "anims": [
+        "idle",
+        "walk",
+        "run",
+        "interact",
+        "happy",
+        "sad",
+        "buy"
+      ],
+      "midjourney": "adult shop owner in a smart casual outfit, average build, short hair, friendly warm expression, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body character sheet, T-pose --ar 2:3 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "adult shop owner in a smart casual outfit, average build, short hair, friendly warm expression, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, T-pose, character turnaround, plain neutral background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a adult shop owner in a smart casual outfit, average build, short hair, friendly warm expression, shown full body in a relaxed T-pose for a character turnaround, against a plain background.",
+      "model_3d": "stylized cartoon adult character, average build, short hair, single subject, symmetrical T-pose, arms straight out, plain white background, even diffuse lighting, full body, game-ready proportions, clean silhouette"
+    },
+    {
+      "id": "staff_sales",
+      "name": "Satış Elemanı",
+      "kind": "character",
+      "palette": {
+        "skin": "#F2C9A0",
+        "hair": "#6B3F22",
+        "outfit": "#3ECFB2"
+      },
+      "anims": [
+        "idle",
+        "walk",
+        "work",
+        "interact",
+        "celebrate"
+      ],
+      "midjourney": "adult pet shop sales assistant in a branded apron, average build, bob hair, friendly warm expression, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body character sheet, T-pose --ar 2:3 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "adult pet shop sales assistant in a branded apron, average build, bob hair, friendly warm expression, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, T-pose, character turnaround, plain neutral background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a adult pet shop sales assistant in a branded apron, average build, bob hair, friendly warm expression, shown full body in a relaxed T-pose for a character turnaround, against a plain background.",
+      "model_3d": "stylized cartoon adult character, average build, bob hair, single subject, symmetrical T-pose, arms straight out, plain white background, even diffuse lighting, full body, game-ready proportions, clean silhouette"
+    },
+    {
+      "id": "staff_groomer",
+      "name": "Pet Bakıcısı",
+      "kind": "character",
+      "palette": {
+        "skin": "#8D5A3B",
+        "hair": "#1F1A16",
+        "outfit": "#4FA8F5"
+      },
+      "anims": [
+        "idle",
+        "walk",
+        "work",
+        "interact",
+        "celebrate"
+      ],
+      "midjourney": "adult pet groomer in a practical smock with tool pockets, slim build, bun hair, friendly warm expression, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body character sheet, T-pose --ar 2:3 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "adult pet groomer in a practical smock with tool pockets, slim build, bun hair, friendly warm expression, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, T-pose, character turnaround, plain neutral background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a adult pet groomer in a practical smock with tool pockets, slim build, bun hair, friendly warm expression, shown full body in a relaxed T-pose for a character turnaround, against a plain background.",
+      "model_3d": "stylized cartoon adult character, slim build, bun hair, single subject, symmetrical T-pose, arms straight out, plain white background, even diffuse lighting, full body, game-ready proportions, clean silhouette"
+    },
+    {
+      "id": "staff_cleaner",
+      "name": "Temizlikçi",
+      "kind": "character",
+      "palette": {
+        "skin": "#C08552",
+        "hair": "#3A2A1E",
+        "outfit": "#FFC93C"
+      },
+      "anims": [
+        "idle",
+        "walk",
+        "work",
+        "interact",
+        "celebrate"
+      ],
+      "midjourney": "adult cleaner in coveralls holding nothing, stocky build, cap hair, friendly warm expression, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body character sheet, T-pose --ar 2:3 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "adult cleaner in coveralls holding nothing, stocky build, cap hair, friendly warm expression, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, T-pose, character turnaround, plain neutral background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a adult cleaner in coveralls holding nothing, stocky build, cap hair, friendly warm expression, shown full body in a relaxed T-pose for a character turnaround, against a plain background.",
+      "model_3d": "stylized cartoon adult character, stocky build, cap hair, single subject, symmetrical T-pose, arms straight out, plain white background, even diffuse lighting, full body, game-ready proportions, clean silhouette"
+    },
+    {
+      "id": "staff_manager",
+      "name": "Müdür",
+      "kind": "character",
+      "palette": {
+        "skin": "#E0A97B",
+        "hair": "#8A8A8A",
+        "outfit": "#A26BFA"
+      },
+      "anims": [
+        "idle",
+        "walk",
+        "work",
+        "interact",
+        "celebrate"
+      ],
+      "midjourney": "older adult shop manager in a neat blazer, average build, short hair, friendly warm expression, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body character sheet, T-pose --ar 2:3 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "older adult shop manager in a neat blazer, average build, short hair, friendly warm expression, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, T-pose, character turnaround, plain neutral background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a older adult shop manager in a neat blazer, average build, short hair, friendly warm expression, shown full body in a relaxed T-pose for a character turnaround, against a plain background.",
+      "model_3d": "stylized cartoon older adult character, average build, short hair, single subject, symmetrical T-pose, arms straight out, plain white background, even diffuse lighting, full body, game-ready proportions, clean silhouette"
+    },
+    {
+      "id": "cust_child",
+      "name": "Çocuk Müşteri",
+      "kind": "character",
+      "palette": {
+        "skin": "#F2C9A0",
+        "hair": "#C56A2E",
+        "outfit": "#FF6B8A"
+      },
+      "anims": [
+        "walk",
+        "look_around",
+        "pick_pet",
+        "pay",
+        "celebrate",
+        "leave"
+      ],
+      "midjourney": "young child casual shopper, slim build, short hair, friendly warm expression, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body character sheet, T-pose --ar 2:3 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "young child casual shopper, slim build, short hair, friendly warm expression, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, T-pose, character turnaround, plain neutral background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a young child casual shopper, slim build, short hair, friendly warm expression, shown full body in a relaxed T-pose for a character turnaround, against a plain background.",
+      "model_3d": "stylized cartoon young child character, slim build, short hair, single subject, symmetrical T-pose, arms straight out, plain white background, even diffuse lighting, full body, game-ready proportions, clean silhouette"
+    },
+    {
+      "id": "cust_teen",
+      "name": "Genç Müşteri",
+      "kind": "character",
+      "palette": {
+        "skin": "#8D5A3B",
+        "hair": "#241A33",
+        "outfit": "#4FA8F5"
+      },
+      "anims": [
+        "walk",
+        "look_around",
+        "pick_pet",
+        "pay",
+        "celebrate",
+        "leave"
+      ],
+      "midjourney": "teenager casual shopper, slim build, ponytail hair, friendly warm expression, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body character sheet, T-pose --ar 2:3 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "teenager casual shopper, slim build, ponytail hair, friendly warm expression, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, T-pose, character turnaround, plain neutral background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a teenager casual shopper, slim build, ponytail hair, friendly warm expression, shown full body in a relaxed T-pose for a character turnaround, against a plain background.",
+      "model_3d": "stylized cartoon teenager character, slim build, ponytail hair, single subject, symmetrical T-pose, arms straight out, plain white background, even diffuse lighting, full body, game-ready proportions, clean silhouette"
+    },
+    {
+      "id": "cust_adult",
+      "name": "Yetişkin Müşteri",
+      "kind": "character",
+      "palette": {
+        "skin": "#C08552",
+        "hair": "#4A2E20",
+        "outfit": "#3ECFB2"
+      },
+      "anims": [
+        "walk",
+        "look_around",
+        "pick_pet",
+        "pay",
+        "celebrate",
+        "leave"
+      ],
+      "midjourney": "adult casual shopper, average build, bob hair, friendly warm expression, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body character sheet, T-pose --ar 2:3 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "adult casual shopper, average build, bob hair, friendly warm expression, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, T-pose, character turnaround, plain neutral background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a adult casual shopper, average build, bob hair, friendly warm expression, shown full body in a relaxed T-pose for a character turnaround, against a plain background.",
+      "model_3d": "stylized cartoon adult character, average build, bob hair, single subject, symmetrical T-pose, arms straight out, plain white background, even diffuse lighting, full body, game-ready proportions, clean silhouette"
+    },
+    {
+      "id": "cust_senior",
+      "name": "Yaşlı Müşteri",
+      "kind": "character",
+      "palette": {
+        "skin": "#5C3A24",
+        "hair": "#B8B8B8",
+        "outfit": "#DCC7AB"
+      },
+      "anims": [
+        "walk",
+        "look_around",
+        "pick_pet",
+        "pay",
+        "celebrate",
+        "leave"
+      ],
+      "midjourney": "older adult casual shopper, stocky build, short hair, friendly warm expression, premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, full body character sheet, T-pose --ar 2:3 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "older adult casual shopper, stocky build, short hair, friendly warm expression, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, full body, T-pose, character turnaround, plain neutral background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The subject is a older adult casual shopper, stocky build, short hair, friendly warm expression, shown full body in a relaxed T-pose for a character turnaround, against a plain background.",
+      "model_3d": "stylized cartoon older adult character, stocky build, short hair, single subject, symmetrical T-pose, arms straight out, plain white background, even diffuse lighting, full body, game-ready proportions, clean silhouette"
+    }
+  ],
+  "environment": [
+    {
+      "id": "small",
+      "name": "Küçük Pet Shop",
+      "kind": "environment",
+      "palette": {
+        "accent": "#F2A65A",
+        "floor": "#8A7663",
+        "wall": "#F0DFC6",
+        "trim": "#5C4A3D"
+      },
+      "midjourney": "pet shop interior, Küçük Pet Shop interior, Tek vitrin, ahşap raflar, mahalle sıcaklığı., premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, wide establishing shot, isometric --ar 16:9 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "pet shop interior, Küçük Pet Shop interior, Tek vitrin, ahşap raflar, mahalle sıcaklığı., premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, isometric view, game environment, no people\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The scene is the interior of a Küçük Pet Shop interior, Tek vitrin, ahşap raflar, mahalle sıcaklığı., shown from a slightly elevated three-quarter angle as a game environment, empty of people.",
+      "model_3d": "pet shop interior modular kit, Küçük Pet Shop, shelving, counter, display cases, stylized cartoon, plain background, even diffuse lighting, clean topology"
+    },
+    {
+      "id": "modern",
+      "name": "Modern Pet Store",
+      "kind": "environment",
+      "palette": {
+        "accent": "#4FC3E8",
+        "floor": "#DCC7AB",
+        "wall": "#FFF6E9",
+        "trim": "#4FA8F5"
+      },
+      "midjourney": "pet shop interior, Modern Pet Store interior, Cam vitrinler, aydınlık koridorlar, gerçek trafik., premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, wide establishing shot, isometric --ar 16:9 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "pet shop interior, Modern Pet Store interior, Cam vitrinler, aydınlık koridorlar, gerçek trafik., premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, isometric view, game environment, no people\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The scene is the interior of a Modern Pet Store interior, Cam vitrinler, aydınlık koridorlar, gerçek trafik., shown from a slightly elevated three-quarter angle as a game environment, empty of people.",
+      "model_3d": "pet shop interior modular kit, Modern Pet Store, shelving, counter, display cases, stylized cartoon, plain background, even diffuse lighting, clean topology"
+    },
+    {
+      "id": "premium",
+      "name": "Premium Pet Center",
+      "kind": "environment",
+      "palette": {
+        "accent": "#5AD6A8",
+        "floor": "#FBEEDC",
+        "wall": "#E8F4F0",
+        "trim": "#3ECFB2"
+      },
+      "midjourney": "pet shop interior, Premium Pet Center interior, Bakım salonu, veteriner köşesi, klinik ferahlık., premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, wide establishing shot, isometric --ar 16:9 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "pet shop interior, Premium Pet Center interior, Bakım salonu, veteriner köşesi, klinik ferahlık., premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, isometric view, game environment, no people\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The scene is the interior of a Premium Pet Center interior, Bakım salonu, veteriner köşesi, klinik ferahlık., shown from a slightly elevated three-quarter angle as a game environment, empty of people.",
+      "model_3d": "pet shop interior modular kit, Premium Pet Center, shelving, counter, display cases, stylized cartoon, plain background, even diffuse lighting, clean topology"
+    },
+    {
+      "id": "luxury",
+      "name": "Luxury Animal World",
+      "kind": "environment",
+      "palette": {
+        "accent": "#B98BFF",
+        "floor": "#2E2440",
+        "wall": "#3A2C52",
+        "trim": "#A26BFA"
+      },
+      "midjourney": "pet shop interior, Luxury Animal World interior, Akvaryum duvarı, kuş kubbesi, şehrin gösteri merkezi., premium mobile game 3D cartoon character, Pixar quality, stylized realistic materials, soft subsurface scattering, warm key light, cool bounce light, bright rim light, expressive eyes, clean plain background, game ready asset, wide establishing shot, isometric --ar 16:9 --style raw --stylize 250 --v 6",
+      "stable_diffusion": "pet shop interior, Luxury Animal World interior, Akvaryum duvarı, kuş kubbesi, şehrin gösteri merkezi., premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, isometric view, game environment, no people\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A premium mobile game asset rendered in a stylized 3D cartoon style reminiscent of a Pixar short. Materials are soft and believable rather than flat, lit by a warm key light from the upper left, a cool sky-blue bounce from the lower right, and a bright rim light separating the subject from the background. The scene is the interior of a Luxury Animal World interior, Akvaryum duvarı, kuş kubbesi, şehrin gösteri merkezi., shown from a slightly elevated three-quarter angle as a game environment, empty of people.",
+      "model_3d": "pet shop interior modular kit, Luxury Animal World, shelving, counter, display cases, stylized cartoon, plain background, even diffuse lighting, clean topology"
+    }
+  ],
+  "icons": [
+    {
+      "id": "coin",
+      "name": "Altın",
+      "kind": "icon",
+      "group": "currency",
+      "palette": {
+        "base": "#FFC93C"
+      },
+      "midjourney": "Altın game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Altın mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a altın, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Altın icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "gem",
+      "name": "Elmas",
+      "kind": "icon",
+      "group": "currency",
+      "palette": {
+        "base": "#A26BFA"
+      },
+      "midjourney": "Elmas game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Elmas mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a elmas, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Elmas icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "heart",
+      "name": "Sevgi",
+      "kind": "icon",
+      "group": "currency",
+      "palette": {
+        "base": "#FF6B8A"
+      },
+      "midjourney": "Sevgi game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Sevgi mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a sevgi, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Sevgi icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "ticket",
+      "name": "Bilet",
+      "kind": "icon",
+      "group": "currency",
+      "palette": {
+        "base": "#3ECFB2"
+      },
+      "midjourney": "Bilet game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Bilet mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a bilet, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Bilet icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "star",
+      "name": "Yıldız",
+      "kind": "icon",
+      "group": "currency",
+      "palette": {
+        "base": "#FFC93C"
+      },
+      "midjourney": "Yıldız game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Yıldız mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a yıldız, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Yıldız icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "shop",
+      "name": "Mağaza",
+      "kind": "icon",
+      "group": "shop",
+      "palette": {
+        "base": "#FF8A3D"
+      },
+      "midjourney": "Mağaza game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Mağaza mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a mağaza, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Mağaza icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "cart",
+      "name": "Sepet",
+      "kind": "icon",
+      "group": "shop",
+      "palette": {
+        "base": "#4FA8F5"
+      },
+      "midjourney": "Sepet game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Sepet mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a sepet, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Sepet icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "cage",
+      "name": "Kafes",
+      "kind": "icon",
+      "group": "shop",
+      "palette": {
+        "base": "#B9A48C"
+      },
+      "midjourney": "Kafes game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Kafes mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a kafes, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Kafes icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "shelf",
+      "name": "Raf",
+      "kind": "icon",
+      "group": "shop",
+      "palette": {
+        "base": "#8A7663"
+      },
+      "midjourney": "Raf game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Raf mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a raf, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Raf icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "register",
+      "name": "Kasa",
+      "kind": "icon",
+      "group": "shop",
+      "palette": {
+        "base": "#3ECFB2"
+      },
+      "midjourney": "Kasa game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Kasa mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a kasa, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Kasa icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "bowl",
+      "name": "Mama Kabı",
+      "kind": "icon",
+      "group": "shop",
+      "palette": {
+        "base": "#4FA8F5"
+      },
+      "midjourney": "Mama Kabı game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Mama Kabı mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a mama kabı, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Mama Kabı icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "bone",
+      "name": "Kemik",
+      "kind": "icon",
+      "group": "shop",
+      "palette": {
+        "base": "#FBEEDC"
+      },
+      "midjourney": "Kemik game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Kemik mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a kemik, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Kemik icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "fish_food",
+      "name": "Balık Yemi",
+      "kind": "icon",
+      "group": "shop",
+      "palette": {
+        "base": "#FFC93C"
+      },
+      "midjourney": "Balık Yemi game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Balık Yemi mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a balık yemi, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Balık Yemi icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "toy_ball",
+      "name": "Oyuncak",
+      "kind": "icon",
+      "group": "shop",
+      "palette": {
+        "base": "#FF6B8A"
+      },
+      "midjourney": "Oyuncak game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Oyuncak mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a oyuncak, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Oyuncak icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "leash",
+      "name": "Tasma",
+      "kind": "icon",
+      "group": "shop",
+      "palette": {
+        "base": "#FF8A3D"
+      },
+      "midjourney": "Tasma game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Tasma mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a tasma, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Tasma icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "upgrade",
+      "name": "Geliştirme",
+      "kind": "icon",
+      "group": "upgrade",
+      "palette": {
+        "base": "#3ECFB2"
+      },
+      "midjourney": "Geliştirme game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Geliştirme mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a geliştirme, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Geliştirme icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "speed",
+      "name": "Hız",
+      "kind": "icon",
+      "group": "upgrade",
+      "palette": {
+        "base": "#4FA8F5"
+      },
+      "midjourney": "Hız game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Hız mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a hız, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Hız icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "capacity",
+      "name": "Kapasite",
+      "kind": "icon",
+      "group": "upgrade",
+      "palette": {
+        "base": "#FF8A3D"
+      },
+      "midjourney": "Kapasite game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Kapasite mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a kapasite, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Kapasite icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "income",
+      "name": "Gelir",
+      "kind": "icon",
+      "group": "upgrade",
+      "palette": {
+        "base": "#FFC93C"
+      },
+      "midjourney": "Gelir game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Gelir mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a gelir, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Gelir icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "staff",
+      "name": "Personel",
+      "kind": "icon",
+      "group": "upgrade",
+      "palette": {
+        "base": "#A26BFA"
+      },
+      "midjourney": "Personel game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Personel mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a personel, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Personel icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "clean",
+      "name": "Temizlik",
+      "kind": "icon",
+      "group": "upgrade",
+      "palette": {
+        "base": "#4FA8F5"
+      },
+      "midjourney": "Temizlik game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Temizlik mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a temizlik, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Temizlik icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "pet_cat",
+      "name": "Kedi",
+      "kind": "icon",
+      "group": "pet",
+      "palette": {
+        "base": "#F0A15C"
+      },
+      "midjourney": "Kedi game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Kedi mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a kedi, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Kedi icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "pet_dog",
+      "name": "Köpek",
+      "kind": "icon",
+      "group": "pet",
+      "palette": {
+        "base": "#C98A4B"
+      },
+      "midjourney": "Köpek game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Köpek mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a köpek, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Köpek icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "pet_rabbit",
+      "name": "Tavşan",
+      "kind": "icon",
+      "group": "pet",
+      "palette": {
+        "base": "#F6E3C8"
+      },
+      "midjourney": "Tavşan game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Tavşan mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a tavşan, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Tavşan icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "pet_bird",
+      "name": "Kuş",
+      "kind": "icon",
+      "group": "pet",
+      "palette": {
+        "base": "#9BC4EE"
+      },
+      "midjourney": "Kuş game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Kuş mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a kuş, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Kuş icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "pet_fish",
+      "name": "Balık",
+      "kind": "icon",
+      "group": "pet",
+      "palette": {
+        "base": "#FF9E7D"
+      },
+      "midjourney": "Balık game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Balık mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a balık, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Balık icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "paw",
+      "name": "Pati",
+      "kind": "icon",
+      "group": "pet",
+      "palette": {
+        "base": "#FF8A3D"
+      },
+      "midjourney": "Pati game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Pati mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a pati, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Pati icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "trophy",
+      "name": "Kupa",
+      "kind": "icon",
+      "group": "achievement",
+      "palette": {
+        "base": "#FFC93C"
+      },
+      "midjourney": "Kupa game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Kupa mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a kupa, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Kupa icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "medal",
+      "name": "Madalya",
+      "kind": "icon",
+      "group": "achievement",
+      "palette": {
+        "base": "#FF8A3D"
+      },
+      "midjourney": "Madalya game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Madalya mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a madalya, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Madalya icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "crown",
+      "name": "Taç",
+      "kind": "icon",
+      "group": "achievement",
+      "palette": {
+        "base": "#FFC93C"
+      },
+      "midjourney": "Taç game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Taç mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a taç, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Taç icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "badge",
+      "name": "Rozet",
+      "kind": "icon",
+      "group": "achievement",
+      "palette": {
+        "base": "#4FA8F5"
+      },
+      "midjourney": "Rozet game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Rozet mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a rozet, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Rozet icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "gift",
+      "name": "Hediye",
+      "kind": "icon",
+      "group": "achievement",
+      "palette": {
+        "base": "#FF6B8A"
+      },
+      "midjourney": "Hediye game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Hediye mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a hediye, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Hediye icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "settings",
+      "name": "Ayarlar",
+      "kind": "icon",
+      "group": "system",
+      "palette": {
+        "base": "#B9A48C"
+      },
+      "midjourney": "Ayarlar game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Ayarlar mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a ayarlar, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Ayarlar icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "sound_on",
+      "name": "Ses Açık",
+      "kind": "icon",
+      "group": "system",
+      "palette": {
+        "base": "#3ECFB2"
+      },
+      "midjourney": "Ses Açık game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Ses Açık mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a ses açık, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Ses Açık icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "sound_off",
+      "name": "Ses Kapalı",
+      "kind": "icon",
+      "group": "system",
+      "palette": {
+        "base": "#B9A48C"
+      },
+      "midjourney": "Ses Kapalı game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Ses Kapalı mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a ses kapalı, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Ses Kapalı icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "close",
+      "name": "Kapat",
+      "kind": "icon",
+      "group": "system",
+      "palette": {
+        "base": "#FF5C5C"
+      },
+      "midjourney": "Kapat game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Kapat mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a kapat, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Kapat icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "check",
+      "name": "Onay",
+      "kind": "icon",
+      "group": "system",
+      "palette": {
+        "base": "#3ECFB2"
+      },
+      "midjourney": "Onay game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Onay mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a onay, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Onay icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "plus",
+      "name": "Ekle",
+      "kind": "icon",
+      "group": "system",
+      "palette": {
+        "base": "#3ECFB2"
+      },
+      "midjourney": "Ekle game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Ekle mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a ekle, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Ekle icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "lock",
+      "name": "Kilit",
+      "kind": "icon",
+      "group": "system",
+      "palette": {
+        "base": "#B9A48C"
+      },
+      "midjourney": "Kilit game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Kilit mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a kilit, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Kilit icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "info",
+      "name": "Bilgi",
+      "kind": "icon",
+      "group": "system",
+      "palette": {
+        "base": "#4FA8F5"
+      },
+      "midjourney": "Bilgi game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Bilgi mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a bilgi, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Bilgi icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    },
+    {
+      "id": "ad",
+      "name": "Reklam",
+      "kind": "icon",
+      "group": "system",
+      "palette": {
+        "base": "#A26BFA"
+      },
+      "midjourney": "Reklam game icon, glossy 3D cartoon icon, rounded chunky shape, soft shadows, premium mobile UI, centered, plain background --ar 1:1 --style raw --v 6",
+      "stable_diffusion": "Reklam mobile game icon, glossy 3D render, rounded chunky silhouette, premium mobile game 3D cartoon, stylized realistic materials, Pixar-quality character design, soft subsurface scattering, warm key light from upper left with cool sky bounce, bright rim light, clean topology, game-ready, appealing oversized expressive eyes, centered, isolated on plain background\nNegative: photorealistic, photograph, realistic fur detail, horror, uncanny, extra limbs, deformed, blurry, low quality, jpeg artifacts, watermark, text, signature, flat vector, 2d illustration, cel shaded, harsh shadows, muddy grey shadows, dark gritty, cluttered background",
+      "flux": "A single glossy 3D game icon of a reklam, with a rounded chunky silhouette and soft shadows, centered on a plain background, in a premium mobile UI style.",
+      "model_3d": "Reklam icon prop, stylized cartoon, single object, centered, plain white background, even lighting"
+    }
+  ]
+}
