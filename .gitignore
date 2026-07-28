@@ -37,3 +37,7 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+
+# Pexels download cache. Re-fetchable, and 4000px JPEGs do not belong in git.
+/art/pexels-cache/
+/art/reference/
