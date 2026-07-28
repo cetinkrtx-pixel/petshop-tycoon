@@ -1,0 +1,29 @@
+# Line endings.
+#
+# Authored on Windows, built in CI on Ubuntu. Without this, git rewrites text
+# files to CRLF on checkout here and the determinism job on Linux sees every
+# Python file as modified — the check would fail on line endings rather than on
+# anything real.
+* text=auto eol=lf
+
+# Godot and Blender formats that must never be touched.
+*.glb      binary
+*.png      binary
+*.wav      binary
+*.aar      binary
+*.keystore binary
+*.blend    binary
+*.ctex     binary
+*.import   text eol=lf
+
+# Generated output. Marking it keeps pull request diffs readable: GitHub
+# collapses these by default instead of pretending a 40k-line regenerated
+# catalogue is something a human wrote.
+assets/**            linguist-generated=true
+scripts/catalog.gd   linguist-generated=true
+scripts/palette.gd   linguist-generated=true
+docs/AI_PROMPTS.md   linguist-generated=true
+
+# Third-party. Excluded from the language statistics so the repo reads as the
+# Python and GDScript it actually is.
+addons/**  linguist-vendored=true
