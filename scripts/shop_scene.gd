@@ -166,6 +166,21 @@ func _audit() -> void:
 			% [id, r[0], r[1], aabb, view.current_state(),
 			r[2].x, r[2].y, r[2].z])
 
+	var prop_meshes := 0
+	for c in _content.get_children():
+		if c is PetView:
+			continue
+		prop_meshes += _find_meshes(c).size()
+	print("    props/room meshes: %d" % prop_meshes)
+
+	# Audio proves itself the same way the meshes do: by reporting that a
+	# player is actually running, not that a file exists on disk.
+	Audio.ui("coin")
+	await get_tree().create_timer(0.1).timeout
+	print("    audio: ambience=%s sfx=%d buses=%s"
+		% [Audio.ambience_playing(), Audio.sfx_playing(),
+		Audio.bus_summary()])
+
 
 func _visual_height(n: Node) -> float:
 	var hi := 0.0
@@ -175,12 +190,6 @@ func _visual_height(n: Node) -> float:
 		var a: AABB = m.global_transform * m.mesh.get_aabb()
 		hi = maxf(hi, a.position.y + a.size.y)
 	return hi
-	var prop_meshes := 0
-	for c in _content.get_children():
-		if c is PetView:
-			continue
-		prop_meshes += _find_meshes(c).size()
-	print("    props/room meshes: %d" % prop_meshes)
 
 
 func _find_meshes(n: Node) -> Array:

@@ -31,3 +31,9 @@ Thumbs.db
 # them, they are deterministic, and a fresh clone should run without a build.
 /art/render/
 /art/turntable/
+
+# Secrets. Never commit an API key: the repo is on GitHub even if private,
+# and a leaked key stays in the history after you delete the file.
+.env
+.env.*
+!.env.example

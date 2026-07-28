@@ -111,12 +111,17 @@ func ambience(tier_key: String) -> void:
 	if s == null:
 		return
 	if s is AudioStreamWAV:
+		# loop_mode only. Setting loop_end = 0 means "loop ends at sample zero",
+		# i.e. a zero-length loop — the player reported not playing at all and
+		# the shop had no room tone. Leaving the markers alone makes the loop
+		# span the whole file, which is what the generated ambience already is:
+		# build_audio.py cross-fades its own tail into its head.
 		s.loop_mode = AudioStreamWAV.LOOP_FORWARD
-		s.loop_begin = 0
-		s.loop_end = 0
 	_current_ambience = tier_key
 	_ambience.stream = s
 	_ambience.play()
+	if not _ambience.playing:
+		push_warning("Audio: ambience '%s' failed to start" % tier_key)
 
 
 func stop_ambience() -> void:
@@ -148,12 +153,15 @@ func _stream(path: String) -> AudioStream:
 			% path)
 		_cache[path] = null
 		return null
-	# Duplicated because loop_mode is a property of the stream resource, and
-	# Godot hands out the same cached instance to every caller — mutating it
-	# would make every user of that WAV loop.
+	# Deep duplicate. loop_mode is a property of the stream resource and Godot
+	# hands the same cached instance to every caller, so it has to be copied
+	# before being mutated — but a shallow duplicate() drops the sample data.
+	# The player then started and ended in the same frame: `playing` was true
+	# immediately after play() and false a moment later, and the shop had no
+	# room tone with nothing in the log to explain it.
 	var s := (load(path) as AudioStream)
 	if s != null:
-		s = s.duplicate()
+		s = s.duplicate(true)
 	_cache[path] = s
 	return s
 
@@ -161,6 +169,33 @@ func _stream(path: String) -> AudioStream:
 # ---------------------------------------------------------------------------
 # Volume
 # ---------------------------------------------------------------------------
+
+## Diagnostics. "The WAV is in assets/" and "the player is audible" are
+## different claims, and only the second one is what the user hears.
+func ambience_playing() -> bool:
+	return _ambience != null and _ambience.playing
+
+
+func sfx_playing() -> int:
+	var n := 0
+	for p in _sfx:
+		if p.playing:
+			n += 1
+	return n
+
+
+func bus_summary() -> String:
+	var parts: Array[String] = []
+	for bus in ["Master"] + BUSES:
+		var idx := AudioServer.get_bus_index(bus)
+		if idx == -1:
+			parts.append("%s=MISSING" % bus)
+			continue
+		parts.append("%s=%s%.0f%%" % [bus,
+			("muted " if AudioServer.is_bus_mute(idx) else ""),
+			db_to_linear(AudioServer.get_bus_volume_db(idx)) * 100.0])
+	return ", ".join(parts)
+
 
 func set_volume(bus: String, linear: float) -> void:
 	_volumes[bus] = clampf(linear, 0.0, 1.0)
