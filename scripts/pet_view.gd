@@ -31,6 +31,20 @@ const LOOPING := ["idle", "walk", "run", "swim"]
 @export var auto_lod: bool = true
 @export var lod_distances: PackedFloat32Array = [6.0, 14.0]
 
+## Uniform scale applied to the loaded model.
+##
+## The meshes are built at real-world size — a cat is 30 cm tall — and that is
+## correct for the source assets. It is wrong on screen: in a 7 m room shot
+## from 7 m away, a real cat is about fifteen pixels and a goldfish is
+## invisible. Tycoon games scale display animals up so the thing the player is
+## buying is actually legible. Kept as a view property rather than baked into
+## the GLB so the models stay physically sized for anything else that uses them.
+@export var display_scale: float = 1.0:
+	set(v):
+		display_scale = maxf(0.01, v)
+		if _model != null:
+			_apply_scale()
+
 var _model: Node3D
 var _anim_player: AnimationPlayer
 var _tree: AnimationTree
@@ -76,8 +90,23 @@ func _reload() -> void:
 				add_child(lod)
 				_lod_nodes.append(lod)
 
+	_apply_scale()
 	_setup_animation()
 	_set_lod(0)
+
+
+func _apply_scale() -> void:
+	for n in _lod_nodes:
+		n.scale = Vector3.ONE * display_scale
+
+
+## True while the state machine is actually advancing. Used by the shop audit:
+## a model can be present, visible and completely static, and "it is in the
+## scene" is not the claim that matters.
+func current_state() -> String:
+	if _state == null:
+		return ""
+	return String(_state.get_current_node())
 
 
 func _instantiate(path: String) -> Node3D:
@@ -124,10 +153,16 @@ func _setup_animation() -> void:
 	# AnimationNodeStateMachine has no set_start_node(). Godot creates implicit
 	# "Start" and "End" nodes, and the entry state is whichever node "Start"
 	# transitions into.
-	sm.add_transition("Start", home, _transition(0.0))
+	#
+	# This one must be ADVANCE_MODE_AUTO. ENABLED only means "travel() is
+	# allowed to take this edge" — it does not fire on its own, so with ENABLED
+	# every model sat on the Start node forever, visible and completely
+	# motionless, and nothing in the logs said so.
+	sm.add_transition("Start", home, _transition(0.0, true))
 
 	# Fully connected: any clip can interrupt any other. A pet reacting to a
-	# tap mid-walk must not have to finish the walk cycle first.
+	# tap mid-walk must not have to finish the walk cycle first. These stay
+	# ENABLED — they are taken by travel(), not automatically.
 	for a in placed:
 		for b in placed:
 			if a == b:
@@ -143,14 +178,24 @@ func _setup_animation() -> void:
 	_tree.active = true
 	_state = _tree.get("parameters/playback")
 
+	# Kick the playback explicitly rather than relying on the Start node to
+	# advance. Neither ADVANCE_MODE_ENABLED nor AUTO moved it off "Start" —
+	# every model stood frozen in bind pose, present and visible and doing
+	# nothing. start() is the documented way to name the initial state and it
+	# is the only one that actually works here.
+	if _state != null:
+		_state.start(home)
+
 	_anim_player.animation_finished.connect(_on_finished)
 
 
-static func _transition(xfade: float) -> AnimationNodeStateMachineTransition:
+static func _transition(xfade: float,
+		auto := false) -> AnimationNodeStateMachineTransition:
 	var t := AnimationNodeStateMachineTransition.new()
 	t.switch_mode = AnimationNodeStateMachineTransition.SWITCH_MODE_SYNC
 	t.xfade_time = xfade
-	t.advance_mode = AnimationNodeStateMachineTransition.ADVANCE_MODE_ENABLED
+	t.advance_mode = (AnimationNodeStateMachineTransition.ADVANCE_MODE_AUTO
+		if auto else AnimationNodeStateMachineTransition.ADVANCE_MODE_ENABLED)
 	return t
 
 

@@ -16,6 +16,14 @@ const ROTATE_SPEED := 0.22
 ## stay below it or it looks at the roof.
 const CEIL_H := 3.2
 
+## Per-species display scale. See PetView.display_scale for why the models are
+## not simply built bigger.
+const PET_DISPLAY_SCALE := {
+	# Second pass. 2.4 made a cat taller than the shopkeeper and pushed it out
+	# of frame; these read clearly without dominating the room.
+	"cat": 1.5, "dog": 1.4, "rabbit": 1.3, "bird": 2.6, "fish": 2.6,
+}
+
 ## Run the customer simulation. Off makes this a pure asset-review scene.
 @export var simulate: bool = true
 
@@ -119,6 +127,69 @@ func _rebuild() -> void:
 	print("Shop '%s': %.1fx%.1f m, %d props, %d animated, sim=%s, coins=%s"
 		% [key, size.x, size.y, Catalog.LAYOUTS.get(key, []).size(),
 		_views.size(), simulate, Economy.fmt(Economy.coins)])
+	if OS.is_debug_build():
+		_audit()
+
+
+## Reports what actually ended up in the scene with a visible mesh.
+##
+## Counting the nodes we created is not the same as counting what renders — a
+## PetView whose GLB failed to load, or whose LOD logic hid every child, still
+## counts as "placed". This walks the tree and reports real MeshInstance3D
+## visibility and world position, which is the only claim worth making.
+func _audit() -> void:
+	# Deferred. Called straight from _rebuild() it samples frame zero, before
+	# the AnimationTree has ticked once, so every clip reads as "Start" whether
+	# or not the state machine is working — which is exactly the bug it exists
+	# to catch. Half a second in, the reading means something.
+	await get_tree().create_timer(0.5).timeout
+	if not is_inside_tree():
+		return
+
+	var report := {}
+	for v in _views:
+		var meshes := 0
+		var visible_meshes := 0
+		for m in _find_meshes(v):
+			meshes += 1
+			if m.is_visible_in_tree():
+				visible_meshes += 1
+		report[v.pet_id] = [meshes, visible_meshes, v.global_position, v]
+	print("  audit: %d views" % _views.size())
+	for id in report:
+		var r = report[id]
+		var view: PetView = r[3]
+		# Height on screen matters more than presence. Reported so a future
+		# scale regression shows up as a number, not as "looks empty".
+		var aabb := _visual_height(view)
+		print("    %-14s meshes=%d visible=%d h=%.2fm clip=%s pos=%.2f,%.2f,%.2f"
+			% [id, r[0], r[1], aabb, view.current_state(),
+			r[2].x, r[2].y, r[2].z])
+
+
+func _visual_height(n: Node) -> float:
+	var hi := 0.0
+	for m in _find_meshes(n):
+		if m.mesh == null:
+			continue
+		var a: AABB = m.global_transform * m.mesh.get_aabb()
+		hi = maxf(hi, a.position.y + a.size.y)
+	return hi
+	var prop_meshes := 0
+	for c in _content.get_children():
+		if c is PetView:
+			continue
+		prop_meshes += _find_meshes(c).size()
+	print("    props/room meshes: %d" % prop_meshes)
+
+
+func _find_meshes(n: Node) -> Array:
+	var out: Array = []
+	if n is MeshInstance3D:
+		out.append(n)
+	for c in n.get_children():
+		out.append_array(_find_meshes(c))
+	return out
 
 
 func _on_customer_paid(price: float) -> void:
@@ -171,8 +242,15 @@ func _place_pets(key: String, size: Vector2) -> void:
 		var data: Dictionary = pool[(i * 3 + tier_index) % pool.size()]
 		var view := PetView.new()
 		view.pet_id = data["id"]
+		# Species-dependent, because the real sizes differ by an order of
+		# magnitude: a goldfish scaled like a dog is still invisible. These
+		# bring every display animal to roughly the same on-screen mass.
+		view.display_scale = PET_DISPLAY_SCALE.get(data["species"], 2.0)
 		view.position = _to_world(spots[i].x, spots[i].y, size)
-		view.rotation.y = deg_to_rad(180.0 + (i % 3 - 1) * 28.0)
+		# No 180 flip. The pets are modelled facing -Y in Blender, which
+		# `export_yup` maps to +Z — already toward the camera. Adding 180 on
+		# top of that turned the whole display line to face the back wall.
+		view.rotation.y = deg_to_rad((i % 3 - 1) * 24.0)
 		_content.add_child(view)
 		_views.append(view)
 
@@ -197,8 +275,8 @@ func _frame_camera(size: Vector2) -> void:
 	# shot was the outside of the roof with a sliver of interior below it.
 	# Height now barely moves; distance does the work.
 	var span := maxf(size.x, size.y)
-	var height := minf(2.0 + span * 0.055, CEIL_H - 0.7)
-	var dist := size.y * 0.5 + span * 0.42 + 2.0
+	var height := minf(2.2 + span * 0.05, CEIL_H - 0.5)
+	var dist := size.y * 0.5 + span * 0.62 + 3.2
 
 	_rig.position = Vector3.ZERO
 	# +Z is the open side of the room — see _to_world().
