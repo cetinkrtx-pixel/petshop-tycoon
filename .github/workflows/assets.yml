@@ -1,0 +1,69 @@
+name: asset pipeline
+
+# The pipeline's central claim is that it is deterministic: same input, same
+# bytes, on any machine. That claim is worth exactly nothing unless something
+# checks it, and a human will not notice the day it stops being true — a stray
+# `random()` or a dict iteration order would silently start producing churn in
+# every diff.
+#
+# So this job regenerates the 2D assets from scratch and fails if a single byte
+# of the committed output moves.
+
+on:
+  push:
+    paths:
+      - 'tools/**'
+      - '.github/workflows/assets.yml'
+  pull_request:
+    paths:
+      - 'tools/**'
+  workflow_dispatch:
+
+jobs:
+  determinism:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install pipeline dependencies
+        run: pip install numpy pillow skia-python
+
+      - name: Report inventory
+        run: python tools/gen_assets.py --list
+
+      - name: Regenerate 2D assets
+        # Same supersample factor the committed assets were built with. A
+        # different --ss legitimately produces different pixels, so it has to
+        # be pinned here or the check is meaningless.
+        run: python tools/gen_assets.py --only palette,icons,ui,audio,prompts,godot --ss 3
+
+      - name: Fail if regeneration changed anything
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::Regenerating assets produced different bytes."
+            echo "Either the pipeline is no longer deterministic, or the"
+            echo "committed assets are stale. Re-run tools/gen_assets.py"
+            echo "locally and commit the result."
+            git status --porcelain
+            git diff --stat
+            exit 1
+          fi
+          echo "Byte-identical. Pipeline is deterministic."
+
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Byte-compile every pipeline module
+        # Cheap guard against a syntax error reaching main. The Blender scripts
+        # import bpy and cannot be imported here, but they can still be parsed.
+        run: python -m compileall -q tools/

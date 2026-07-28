@@ -9,10 +9,13 @@ rengi değiştirip yeniden çalıştırdığınızda ikon, 3B model ve mağaza k
 birlikte hareket eder.
 
 ```bash
-python tools/gen_assets.py     # 2B: ikonlar, UI, marka, promptlar, katalog
-python tools/gen_3d.py         # 3B: pet meshleri, rig, animasyon, GLB + LOD
+python tools/gen_assets.py     # 2B: ikonlar, UI, ses, promptlar, katalog
+python tools/gen_3d.py         # 3B: pet, karakter, prop, ortam + rig + LOD
 godot --headless --path . --export-debug "Android" build/android/app.apk
 ```
+
+Sıfırdan kurulum, gereksinimler ve sorun giderme: **[SETUP.md](SETUP.md)**.
+Lisans: tescilli, [LICENSE](LICENSE).
 
 ---
 
@@ -35,6 +38,42 @@ godot --headless --path . --export-debug "Android" build/android/app.apk
 | UI | app icon (adaptive dahil), logo, 18 buton, 3 panel, splash |
 | AI promptları | 75 asset × 4 lehçe = 300 prompt |
 | Belgeler | [Sanat Kılavuzu](docs/ART_BIBLE.md), [Mobil Derleme](docs/MOBILE_BUILD.md), [AI Promptları](docs/AI_PROMPTS.md) |
+
+---
+
+## Nasıl görünüyor
+
+Aşağıdaki her görsel bu depodaki kodun çıktısı. Hiçbiri indirilmiş bir asset,
+stok görsel veya bir görsel modelin ürünü değil.
+
+**Oyun** — HUD, 3B mağaza ve müşteri simülasyonu birlikte:
+
+![Oynanış](docs/images/gameplay.png)
+
+**İkon seti** — 41 ikon, tek ışık rigi, 48 px'te okunabilir siluetler:
+
+![İkonlar](docs/images/icons.png)
+
+**2B pet portresi** — SVG'den render edildi: kubbe formu, cam malzemeli gözler,
+kenarlarda sıcak subsurface, temas gölgesi:
+
+![Pet portresi](docs/images/pet-portrait.png)
+
+**3B pet'ler** — tek üreticiden, katalogdaki oran çarpanlarıyla farklılaşıyor:
+
+![3B pet'ler](docs/images/pets-3d.png)
+
+**Karakterler** — 10 kişi, tek mesh topolojisi, tek 19 kemikli rig:
+
+![Karakterler](docs/images/characters-3d.png)
+
+**Prop'lar** — hard-surface, bevel'li; cam gerçekten saydam:
+
+![Prop'lar](docs/images/props-3d.png)
+
+**Dört mağaza tier'ı** — boyut ve palet birlikte büyüyor:
+
+![Mağazalar](docs/images/shops-3d.png)
 
 ---
 
